@@ -1,4 +1,4 @@
-﻿# Astrona
+# Astrona
 
 ![Astrona · MUSIC & UNIVERSE](Astrona-poster.png)
 
@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | **Windows (x64)** | **0.4.1** | [Astrona-0.4.1-Setup.exe](../../releases/download/v0.4.1/Astrona-0.4.1-Setup.exe) | `1EF23D240A1E5316` |
 | **Windows (x64) 免安装** | **0.4.1** | [Astrona-0.4.1-win-x64-portable.zip](../../releases/download/v0.4.1/Astrona-0.4.1-win-x64-portable.zip) | `14D07FEC7FC9C57E` |
-| **Android** | **0.2.2** | [Astrona-0.2.2-android.apk](../../releases/download/android-v0.2.2/Astrona-0.2.2-android.apk) | `C348ACF1040F5C4E` |
+| **Android** | **0.2.3** | [Astrona-0.2.3-android.apk](../../releases/download/android-v0.2.3/Astrona-0.2.3-android.apk) | `986E60FDAC28C31C` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -34,9 +34,9 @@ Get-FileHash .\Astrona-0.4.1-Setup.exe -Algorithm SHA256
 Get-FileHash .\Astrona-0.4.1-win-x64-portable.zip -Algorithm SHA256
 # 期望值: 14d07fec7fc9c57e6ab386a351daa22af9cfccbceeaeeeb2139ad3ad126143ea
 
-# Android 0.2.1
-Get-FileHash .\Astrona-0.2.1-android.apk -Algorithm SHA256
-# 期望值: aecadb2284634076f0ef4d56bb514b60b83ba86f74052f4e5ef66d2ad0126444
+# Android 0.2.3
+Get-FileHash .\Astrona-0.2.3-android.apk -Algorithm SHA256
+# 期望值: 986e60fdac28c31c0804c856773a9a6c18263272078e6f734d4339808f84cf2d
 ```
 
 ---
