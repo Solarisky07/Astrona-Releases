@@ -1,16 +1,1 @@
-{
-  "source_commit": "ce73de64fa6b4d789f9339aee14480b6b36bc5f0",
-  "releases": [
-    {
-      "tag": "android-v0.2.2",
-      "title": "Astrona Android 0.2.2",
-      "files": [
-        "Astrona-0.2.2-android.apk",
-        "Astrona-0.2.2-android.apk.sha256"
-      ],
-      "notes": "### Android 0.2.2 · 桌面小组件\n\n- 播放器 2×2 用唱片展示当前封面，背景随封面变色，保留收藏、播放／暂停和下一首。\n- 番茄钟 2×2 改用雾林背景和大字倒计时，开始、暂停和继续集中在底部按钮。\n- 静心场景 4×2 提供四个风景入口，点图片或文字均可进入对应模式。\n- 日帖默认以 4×2 海岸横幅显示。支持调整大小的桌面可以拉高，让日期和短句显示在晨曦大图卡上。\n- 五款组件都更新了桌面选择器预览。可在桌面长按并搜索 Astrona 添加，也可以保留原先添加的位置。",
-      "archive_url": "https://sdmntprwestus3x01.oaiusercontent.com/files/00000000-b370-82a7-8c7f-896ee266390b/raw?se=2026-12-12T09%3A23%3A59Z&sp=r&sv=2026-06-06&sr=b&scid=04efdc91-8271-4e7a-9451-7b7f4b0af9f3&skoid=fadb8e47-d3c7-4c79-a9c3-970d9af3b213&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-12T00%3A30%3A20Z&ske=2026-12-13T00%3A30%3A20Z&sks=b&skv=2026-06-06&sig=OIWrXIEX%2Bh2GbTjz0woKNqzhCM10mlZfYIZHg8WDcQk%3D",
-      "archive_sha256": "1572b2ca583f34efe78ffbd9d456caa869bdcd1143f38091765eb70f69df293c"
-    }
-  ]
-}
+{"releases":[]}
