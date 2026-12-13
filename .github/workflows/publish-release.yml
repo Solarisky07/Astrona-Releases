@@ -23,7 +23,9 @@ jobs:
       - run: node --test scripts/publish-release.test.cjs
       - name: Verify all draft assets and publish
         run: |
-          sdkmanager "build-tools;35.0.0"
+          if [[ ! -x "$ANDROID_HOME/build-tools/35.0.0/apksigner" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0"
+          fi
           export PATH="$ANDROID_HOME/build-tools/35.0.0:$PATH"
           node scripts/publish-release.cjs
         env:
