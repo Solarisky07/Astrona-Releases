@@ -1,0 +1,53 @@
+name: Verify public downloads
+on:
+  push:
+    branches: [main]
+    paths: ['README.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  downloads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify Latest, platform versions and public files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" > latest.json
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > releases.json
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, subprocess
+          page = pathlib.Path("README.md").read_text()
+          files = re.findall(r'\(\.\./\.\./releases/download/([\w.-]+)/(Astrona-[\w.-]+)\)', page)
+          assert len(files) == 3 and len(set(files)) == 3
+          releases = [r for batch in json.load(open("releases.json")) for r in batch if not r["draft"] and not r["prerelease"]]
+          for tag, name in files:
+              android = name.endswith(".apk")
+              prefix = "android-v" if android else "v"
+              versions = [r for r in releases if re.fullmatch(prefix + r'\d+\.\d+\.\d+', r["tag_name"])]
+              release = max(versions, key=lambda r: tuple(map(int, r["tag_name"][len(prefix):].split("."))))
+              assert tag == release["tag_name"]
+              if not android:
+                  assert json.load(open("latest.json"))["tag_name"] == tag
+              for part in (name, name + ".sha256"):
+                  asset = next(a for a in release["assets"] if a["name"] == part)
+                  url = "https://github.com/Solarisky07/Astrona-Releases/releases/download/" + tag + "/" + part
+                  assert asset["browser_download_url"] == url
+                  subprocess.run(["curl", "--retry", "3", "-fsSL", "--proto", "=https", "-o", part, url], check=True)
+                  path = pathlib.Path(part)
+                  assert path.stat().st_size == asset["size"] > 0
+                  with path.open("rb") as stream:
+                      digest = hashlib.file_digest(stream, "sha256").hexdigest()
+                  assert "sha256:" + digest == asset["digest"]
+                  if part == name:
+                      expected = digest
+                      assert expected in page and expected[:16].upper() in page
+                      print(tag, part, asset["size"], expected)
+              assert pathlib.Path(name + ".sha256").read_text().split() == [expected, name]
+          PY
