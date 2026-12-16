@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.4.9** | [Astrona-0.4.9-Setup.exe](../../releases/download/v0.4.9/Astrona-0.4.9-Setup.exe) | `D021609BA9C39C66` |
-| **Windows (x64) 免安装** | **0.4.9** | [Astrona-0.4.9-win-x64-portable.zip](../../releases/download/v0.4.9/Astrona-0.4.9-win-x64-portable.zip) | `8B65C8B67A39C9BC` |
-| **Android** | **0.2.11** | [Astrona-0.2.11-android.apk](../../releases/download/android-v0.2.11/Astrona-0.2.11-android.apk) | `4D79EFFD15F93F01` |
+| **Windows (x64)** | **0.4.15** | [Astrona-0.4.15-Setup.exe](../../releases/download/v0.4.15/Astrona-0.4.15-Setup.exe) | `D5DE76C189EFB410` |
+| **Windows (x64) 免安装** | **0.4.15** | [Astrona-0.4.15-win-x64-portable.zip](../../releases/download/v0.4.15/Astrona-0.4.15-win-x64-portable.zip) | `0115EC4404B20D61` |
+| **Android** | **0.2.18** | [Astrona-0.2.18-android.apk](../../releases/download/android-v0.2.18/Astrona-0.2.18-android.apk) | `BCB29937B1ACF614` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.4.9
-Get-FileHash .\Astrona-0.4.9-Setup.exe -Algorithm SHA256
-# 期望值: d021609ba9c39c66a39ebe88a56a4d559450891e52ec7c31470a46a7440f7567
+# Windows 0.4.15
+Get-FileHash .\Astrona-0.4.15-Setup.exe -Algorithm SHA256
+# 期望值: d5de76c189efb410600140b96adfd9d182a9e12b5dc82701a34051a71ebbaa8d
 
-# Windows 0.4.9 免安装 ZIP
-Get-FileHash .\Astrona-0.4.9-win-x64-portable.zip -Algorithm SHA256
-# 期望值: 8b65c8b67a39c9bc548dc38308384872124b05bb97210083886e68647cf52aa1
+# Windows 0.4.15 免安装 ZIP
+Get-FileHash .\Astrona-0.4.15-win-x64-portable.zip -Algorithm SHA256
+# 期望值: 0115ec4404b20d61d381a15b86f1e2d7e1f0b4f7b8c3f363f9aeebaeb2893116
 
-# Android 0.2.11
-Get-FileHash .\Astrona-0.2.11-android.apk -Algorithm SHA256
-# 期望值: 4d79effd15f93f0140a5158685f57eac8fbfaf3acd593915446efeee5d6bc984
+# Android 0.2.18
+Get-FileHash .\Astrona-0.2.18-android.apk -Algorithm SHA256
+# 期望值: bcb29937b1acf6146fa00457dfb1b8890cd26c7c22d6a4e69ec4bb273709f5df
 ```
 
 ---
@@ -56,8 +56,9 @@ Get-FileHash .\Astrona-0.2.11-android.apk -Algorithm SHA256
 
 - 浅色 / 深色 / 自动主题，九套配色与自定义强调色
 - 全屏「现在就听」、动态封面、桌面歌词（Windows）、睡眠定时、同步歌词与偏移调节
+- 仿网易云风格的播放页与近全屏歌词、Android 封面悬浮球、Android 桌面小组件（音乐 / 听书 / 哔哩 / 静心）
 - 播放队列与断点续播、收藏、播放历史、可拖动排序的自建歌单
-- 「回响」听歌统计，以及支持专注 / 冥想 / 呼吸 / 睡眠（含唤醒闹钟与全屏沉浸模式）的「静心」空间
+- 「回响」听歌统计（周 / 月 / 年 / 总计），以及支持专注 / 冥想 / 呼吸 / 睡眠（含唤醒闹钟与全屏沉浸模式）的「静心」空间
 - 设置、歌单、收藏、统计可经本地文件或 WebDAV 跨端同步，备份文件名统一 `Astrona.json`
 
 > Astrona 本身不提供任何音频内容。Plex / Audiobookshelf / Subsonic 需自备服务器；哔哩哔哩与在线音乐平台的内容版权归各平台所有；LX 音源由使用者自行导入并对其来源负责。
