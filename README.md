@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.4.15** | [Astrona-0.4.15-Setup.exe](../../releases/download/v0.4.15/Astrona-0.4.15-Setup.exe) | `D5DE76C189EFB410` |
-| **Windows (x64) 免安装** | **0.4.15** | [Astrona-0.4.15-win-x64-portable.zip](../../releases/download/v0.4.15/Astrona-0.4.15-win-x64-portable.zip) | `0115EC4404B20D61` |
-| **Android** | **0.2.18** | [Astrona-0.2.18-android.apk](../../releases/download/android-v0.2.18/Astrona-0.2.18-android.apk) | `BCB29937B1ACF614` |
+| **Windows (x64)** | **0.4.19** | [Astrona-0.4.19-Setup.exe](../../releases/download/v0.4.19/Astrona-0.4.19-Setup.exe) | `821576225895ED5F` |
+| **Windows (x64) 免安装** | **0.4.19** | [Astrona-0.4.19-win-x64-portable.zip](../../releases/download/v0.4.19/Astrona-0.4.19-win-x64-portable.zip) | `555CCC1DEAF99338` |
+| **Android** | **0.2.22** | [Astrona-0.2.22-android.apk](../../releases/download/android-v0.2.22/Astrona-0.2.22-android.apk) | `E3B67A4683E76D50` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.4.15
-Get-FileHash .\Astrona-0.4.15-Setup.exe -Algorithm SHA256
-# 期望值: d5de76c189efb410600140b96adfd9d182a9e12b5dc82701a34051a71ebbaa8d
+# Windows 0.4.19
+Get-FileHash .\Astrona-0.4.19-Setup.exe -Algorithm SHA256
+# 期望值: 821576225895ed5fbc288a0e80e22b1368ba6c832781fd7e0c74d3e4963a65c2
 
-# Windows 0.4.15 免安装 ZIP
-Get-FileHash .\Astrona-0.4.15-win-x64-portable.zip -Algorithm SHA256
-# 期望值: 0115ec4404b20d61d381a15b86f1e2d7e1f0b4f7b8c3f363f9aeebaeb2893116
+# Windows 0.4.19 免安装 ZIP
+Get-FileHash .\Astrona-0.4.19-win-x64-portable.zip -Algorithm SHA256
+# 期望值: 555ccc1deaf993385cd43d0cf764a0369cced1d790c3ca275819520c0504dacb
 
-# Android 0.2.18
-Get-FileHash .\Astrona-0.2.18-android.apk -Algorithm SHA256
-# 期望值: bcb29937b1acf6146fa00457dfb1b8890cd26c7c22d6a4e69ec4bb273709f5df
+# Android 0.2.22
+Get-FileHash .\Astrona-0.2.22-android.apk -Algorithm SHA256
+# 期望值: e3b67a4683e76d504e8249b9a843660f212fd182901ad0b167c4c1724f0947e7
 ```
 
 ---
