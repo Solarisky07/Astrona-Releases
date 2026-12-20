@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.5.0** | [Astrona-0.5.0-Setup.exe](../../releases/download/v0.5.0/Astrona-0.5.0-Setup.exe) | `A0ABF3C685ABD565` |
-| **Windows (x64) 免安装** | **0.5.0** | [Astrona-0.5.0-win-x64-portable.zip](../../releases/download/v0.5.0/Astrona-0.5.0-win-x64-portable.zip) | `982BA5048911B7C5` |
-| **Android** | **0.3.0** | [Astrona-0.3.0-android.apk](../../releases/download/android-v0.3.0/Astrona-0.3.0-android.apk) | `0AAFDE6F869EB03C` |
+| **Windows (x64)** | **0.5.4** | [Astrona-0.5.4-Setup.exe](../../releases/download/v0.5.4/Astrona-0.5.4-Setup.exe) | `D3D9717B4674C115` |
+| **Windows (x64) 免安装** | **0.5.4** | [Astrona-0.5.4-win-x64-portable.zip](../../releases/download/v0.5.4/Astrona-0.5.4-win-x64-portable.zip) | `A30DCF102F3F5257` |
+| **Android** | **0.3.4** | [Astrona-0.3.4-android.apk](../../releases/download/android-v0.3.4/Astrona-0.3.4-android.apk) | `B7F56A6DE9937FB8` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.5.0
-Get-FileHash .\Astrona-0.5.0-Setup.exe -Algorithm SHA256
-# 期望值: a0abf3c685abd565a5b6da037c67c4dec7c8fe5a96ccba4bac015195d4691237
+# Windows 0.5.4
+Get-FileHash .\Astrona-0.5.4-Setup.exe -Algorithm SHA256
+# 期望值: d3d9717b4674c1155dfe0746542e90c685a4fe7d456fb32fdfc9e0a39694f195
 
-# Windows 0.5.0 免安装 ZIP
-Get-FileHash .\Astrona-0.5.0-win-x64-portable.zip -Algorithm SHA256
-# 期望值: 982ba5048911b7c5132d85412a29bee46b838ee582eca8d9a4208557431e6142
+# Windows 0.5.4 免安装 ZIP
+Get-FileHash .\Astrona-0.5.4-win-x64-portable.zip -Algorithm SHA256
+# 期望值: a30dcf102f3f52570895e2c345e970acf58e7f3ada1648205fb7df33f724ade0
 
-# Android 0.3.0
-Get-FileHash .\Astrona-0.3.0-android.apk -Algorithm SHA256
-# 期望值: 0aafde6f869eb03c9812dc51f58f8054d9dfe755f9103bcfe3cc300fa44fc747
+# Android 0.3.4
+Get-FileHash .\Astrona-0.3.4-android.apk -Algorithm SHA256
+# 期望值: b7f56a6de9937fb81ffa4906363e5fc846879bbe583f7da015bc573a7e9305b9
 ```
 
 ---
