@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.5.4** | [Astrona-0.5.4-Setup.exe](../../releases/download/v0.5.4/Astrona-0.5.4-Setup.exe) | `D3D9717B4674C115` |
-| **Windows (x64) 免安装** | **0.5.4** | [Astrona-0.5.4-win-x64-portable.zip](../../releases/download/v0.5.4/Astrona-0.5.4-win-x64-portable.zip) | `A30DCF102F3F5257` |
-| **Android** | **0.3.4** | [Astrona-0.3.4-android.apk](../../releases/download/android-v0.3.4/Astrona-0.3.4-android.apk) | `B7F56A6DE9937FB8` |
+| **Windows (x64)** | **0.6.2** | [Astrona-0.6.2-Setup.exe](https://github.com/Solarisky07/Astrona-Releases/releases/download/v0.6.2/Astrona-0.6.2-Setup.exe) | `B903443F297E8263` |
+| **Windows (x64) 免安装** | **0.6.2** | [Astrona-0.6.2-win-x64-portable.zip](https://github.com/Solarisky07/Astrona-Releases/releases/download/v0.6.2/Astrona-0.6.2-win-x64-portable.zip) | `F35AB7831F105BB6` |
+| **Android** | **0.4.2** | [Astrona-0.4.2-android.apk](https://github.com/Solarisky07/Astrona-Releases/releases/download/android-v0.4.2/Astrona-0.4.2-android.apk) | `687DFFA07F0FCBDF` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
