@@ -12,9 +12,9 @@
 
 | 平台 | 最新版本 | 安装包 | SHA-256（前 16 位） |
 | --- | --- | --- | --- |
-| **Windows (x64)** | **0.6.4** | [Astrona-0.6.4-Setup.exe](https://github.com/Solarisky07/Astrona-Releases/releases/download/v0.6.4/Astrona-0.6.4-Setup.exe) | `7BAA9C4C33669DA5` |
-| **Windows (x64) 免安装** | **0.6.4** | [Astrona-0.6.4-win-x64-portable.zip](https://github.com/Solarisky07/Astrona-Releases/releases/download/v0.6.4/Astrona-0.6.4-win-x64-portable.zip) | `E06C52A7B5CC1C9F` |
-| **Android** | **0.4.4** | [Astrona-0.4.4-android.apk](https://github.com/Solarisky07/Astrona-Releases/releases/download/android-v0.4.4/Astrona-0.4.4-android.apk) | `22D8F7548DDE787D` |
+| **Windows (x64)** | **0.6.5** | [Astrona-0.6.5-Setup.exe](../../releases/download/v0.6.5/Astrona-0.6.5-Setup.exe) | `6AD2121C69A3B136` |
+| **Windows (x64) 免安装** | **0.6.5** | [Astrona-0.6.5-win-x64-portable.zip](../../releases/download/v0.6.5/Astrona-0.6.5-win-x64-portable.zip) | `93E7CF64B8F884FF` |
+| **Android** | **0.4.5** | [Astrona-0.4.5-android.apk](../../releases/download/android-v0.4.5/Astrona-0.4.5-android.apk) | `BCCBB0B6CE06239E` |
 
 Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装。
 
@@ -26,17 +26,17 @@ Windows 免安装版请完整解压 ZIP 后运行 `Astrona.exe`，无需安装�
 ### 校验下载完整性
 
 ```powershell
-# Windows 0.6.4
-Get-FileHash .\Astrona-0.6.4-Setup.exe -Algorithm SHA256
-# 期望值: 7baa9c4c33669da59a23651a7a36ab07e109b804b510fb9b15a1294676a29f48
+# Windows 0.6.5
+Get-FileHash .\Astrona-0.6.5-Setup.exe -Algorithm SHA256
+# 期望值: 6ad2121c69a3b136ae85adb25338a303bfade3678cc08ea93986329cbc719388
 
-# Windows 0.6.4 免安装 ZIP
-Get-FileHash .\Astrona-0.6.4-win-x64-portable.zip -Algorithm SHA256
-# 期望值: e06c52a7b5cc1c9fd1bd708099c2c1906371d2e09ebcca13f382839832a2cbcc
+# Windows 0.6.5 免安装 ZIP
+Get-FileHash .\Astrona-0.6.5-win-x64-portable.zip -Algorithm SHA256
+# 期望值: 93e7cf64b8f884ff3860c897e7aa2fddc984394dba1162c9b0b744b6d580d4f1
 
-# Android 0.4.4
-Get-FileHash .\Astrona-0.4.4-android.apk -Algorithm SHA256
-# 期望值: 22d8f7548dde787d8d4641039df235153e0523bb0afcd8cff1adc67fb142eddd
+# Android 0.4.5
+Get-FileHash .\Astrona-0.4.5-android.apk -Algorithm SHA256
+# 期望值: bccbb0b6ce06239e4cdcf406150c9341c204c9a61f82bb05b29c6e8452954067
 ```
 
 ---
